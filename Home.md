@@ -1,7 +1,7 @@
 Welcome to the Graph_Data_Augmentation wiki! Some tutorials and papers are listed below.
 
 Tutorial:
-<P>[SDM'23](https://github.com/zhao-tong/SDM2023_Graph_Data_Augmentation_Tutorial)</P>
+<P>SDM 2023[_SDM'23_](https://github.com/zhao-tong/SDM2023_Graph_Data_Augmentation_Tutorial)</P>
 
 Papers:
 <p>Zhao T, Liu Y, Neves L, et al. Data augmentation for graph neural networks. In Proceedings of the AAAI Conference on Artificial Intelligence. 2021, 35(12): 11015-11023. [_Paper Link_](https://ojs.aaai.org/index.php/AAAI/article/view/17315)|[_Code Link_](https://github.com/zhao-tong/GAug)

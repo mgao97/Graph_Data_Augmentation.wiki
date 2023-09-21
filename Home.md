@@ -11,7 +11,7 @@ Papers:
 
 * This work studies graph data augmentation for GNN-based node classification by introducing link predictor. 
 * This work proposed two methods: GAug-M and GAug-O to introduce more homophilic structure in the given graph. 
-8 GAug-M uses a link predictor and then select intra-class edges and remove inter-class edges. This method is transductive and the link predictor needs to be retrained if the graph changes.
+* GAug-M uses a link predictor and then select intra-class edges and remove inter-class edges. This method is transductive and the link predictor needs to be retrained if the graph changes.
 * GAug-O is designed for the inductive senario. It is an end-to-end model which use the random-sampled (Gumbel-Softmax) edges from link predictor and then concat them with the original edges to feed the GNN model for node classification. 
 
 [2] Wang Y, Wang W, Liang Y, et al. Nodeaug: Semi-supervised node classification with data augmentation. In Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. 2020: 207-217. [Paper](https://bhooi.github.io/papers/nodeaug_kdd20.pdf)

@@ -7,7 +7,7 @@ SDM 2023[SDM23](https://github.com/zhao-tong/SDM2023_Graph_Data_Augmentation_Tut
 
 Papers:
 
-Zhao T, Liu Y, Neves L, et al. Data augmentation for graph neural networks. In Proceedings of the AAAI Conference on Artificial Intelligence. 2021, 35(12): 11015-11023. [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/17315)|[Code](https://github.com/zhao-tong/GAug)
+Zhao T, Liu Y, Neves L, et al. Data augmentation for graph neural networks. In Proceedings of the AAAI Conference on Artificial Intelligence. 2021, 35(12): 11015-11023. [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/17315) | [Code](https://github.com/zhao-tong/GAug)
 
 * This work studies graph data augmentation for GNN-based node classification by introducing link predictor. 
 * This work proposed two methods: GAug-M and GAug-O to introduce more homophilic structure in the given graph. 
